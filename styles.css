@@ -1,0 +1,83 @@
+/* Reset de bază */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* CONȚINUT PRINCIPAL */
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+/* SECTIUNI */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* TITLURI */
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+/* PARAGRAFE */
+p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* IMAGINI GENERALE */
+img {
+    max-width: 100%;
+    display: block;
+    margin: 10px auto;
+}
+
+/* SLIDESHOW */
+#slideshow {
+    position: relative;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+/* IMAGINI SLIDE */
+.slide {
+    width: 100%;
+    display: none;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
